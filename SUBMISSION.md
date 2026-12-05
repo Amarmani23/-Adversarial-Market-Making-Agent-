@@ -1,9 +1,9 @@
 # Problem 3 - Adversarial Market-Making Agent
 
-**Candidate Name:** Amar Mani  
-**Institution & Roll Identifier:** [Insert college name | Insert roll number]  
-**GitHub Repository Link:** [Insert public repository URL]  
-**Target Commit Hash:** [Insert exact 7-to-40 character SHA]
+**Candidate Name:** Amarmani Yadav
+**Institution & Roll Identifier:** [Vit Bhopal University | 23BCE11179]  
+**GitHub Repository Link:** https://github.com/Amarmani23/-Adversarial-Market-Making-Agent-  
+**Target Commit Hash:** 5c5fe110e6d72cac66f00e852ecfe2d7e0f223a1
 
 ## 1. Problem Definition
 
