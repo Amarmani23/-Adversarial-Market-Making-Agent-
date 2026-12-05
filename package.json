@@ -1,0 +1,25 @@
+{
+  "name": "yubi-adversarial-mm",
+  "version": "1.0.0",
+  "description": "Adversarial Market-Making Agent with price-time priority LOB, toxic-flow defense, and invariant verification.",
+  "type": "module",
+  "main": "dist/src/cli.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:tests": "tsc -p tsconfig.test.json",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "npm run build:tests && node --test \"dist-test/tests/**/*.test.js\"",
+    "eval": "npm run build && node dist/cli.js eval",
+    "tournament": "npm run build && node dist/cli.js tournament",
+    "benchmark": "npm run build && node dist/cli.js benchmark",
+    "stdio": "npm run build && node dist/cli.js stdio",
+    "start": "node dist/cli.js eval"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3"
+  }
+}
