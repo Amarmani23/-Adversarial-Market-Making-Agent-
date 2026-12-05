@@ -55,3 +55,8 @@ npm run stdio       # JSONL stdin/stdout agent protocol
 ## Verification
 
 The test suite covers matching and FIFO, cancellations, STP, fees, quote reconciliation, conservation, ring-buffer behavior, PRNG reproducibility, metrics, quote safety, and every preset tournament regime. The exchange validates uncrossed books, price ordering, level aggregates, order-map consistency, inventory conservation, and cash conservation.
+
+##Screenshorts-report.html
+<img width="1907" height="925" alt="image" src="https://github.com/user-attachments/assets/220e4515-bdbc-4a7e-bc32-c1a1c1d5b472" />
+<img width="1646" height="840" alt="image" src="https://github.com/user-attachments/assets/866d19ad-a232-46d4-a120-615b44ec4d06" />
+
